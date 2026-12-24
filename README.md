@@ -64,5 +64,118 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Simplify is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
-- https://equityzen.com/company/simplify
+Simplify (Simplify Jobs, Inc.) builds an AI-powered job search platform for job seekers. Its tools help users find roles that fit, tailor resumes, and connect with people at target companies, with Copilot, a browser extension that autofills job applications, and Autopilot, which applies to jobs the user chooses. Simplify also publishes open job and internship listings through its SimplifyJobs GitHub organization.
+
+**Areas:** Company · Job Search · Careers · Recruiting · Artificial Intelligence · Resumes · Browser Extension · HR Tech
+
+## Simplify on APIs.io
+
+Everything profiled for Simplify is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/simplify/](https://apis.io/providers/simplify/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Simplify MCP Server](https://apis.io/apis/simplify/simplify-mcp-server/) — Remote MCP server (Streamable HTTP) that connects Simplify to AI assistants such as Claude, ChatGPT, Codex, Grok and Gemini so a user can search jobs, read…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Simplify Authentication](https://apis.io/security/simplify/simplify-authentication/)
+- [Simplify Domain Security](https://apis.io/security/simplify/simplify-domain-security/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Simplify Scopes](https://apis.io/scopes/simplify/simplify-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Simplify Plans Pricing](https://apis.io/plans/simplify/simplify-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Simplify Rate Limits](https://apis.io/rate-limits/simplify/simplify-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://simplify.jobs)
+- [Documentation](https://help.simplify.jobs/)
+- [Getting started](https://help.simplify.jobs/articles/8396475-edit-your-profile-after-onboarding)
+- [Sign up](https://simplify.jobs/auth/register)
+- [Support](https://help.simplify.jobs)
+- [Blog](https://simplify.jobs/blog)
+- [Terms of service](https://simplify.jobs/terms)
+- [Privacy policy](https://simplify.jobs/privacy)
+- [GitHub](https://github.com/SimplifyJobs)
+- [Status](https://status.simplify.jobs/)
+
+## API Evangelist rating
+
+**Kin Score 35.5** — thin · rubric 0.30.0 · scored 2026-12-24
+
+| Facet | Score |
+|---|---|
+| Discoverability | 71.7 |
+| Contract quality | 0.0 |
+| Contract governance | 16.4 |
+| Operational transparency | 49.5 |
+| Developer ergonomics | 40.5 |
+| Access clarity | 50.6 |
+
+**Agent readiness 12.1** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 26.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/simplify/](https://apis.io/providers/simplify/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Simplify: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/simplify/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
